@@ -1,0 +1,10 @@
+CashZam - installation avec l'icone du logo
+
+1. Mets le contenu de ce dossier (index.html, manifest.webmanifest, sw.js et le dossier icons) sur un hebergement web gratuit en HTTPS :
+   - Netlify Drop (app.netlify.com/drop) : glisse le dossier decompresse, tu obtiens une adresse en https.
+   - ou GitHub Pages, ou Cloudflare Pages.
+2. Ouvre l'adresse dans Chrome sur ton telephone.
+3. Menu (trois points) > "Installer l'application" (ou "Ajouter a l'ecran d'accueil"). L'icone CashZam apparait.
+4. Tes donnees sont enregistrees par adresse web : sur la nouvelle adresse l'appli demarre vide.
+   Dans l'ancienne version : page Sauvegardes > "Creer la sauvegarde" > copie le texte.
+   Dans la nouvelle : page Sauvegardes > colle le texte > "Restaurer depuis ce texte".
